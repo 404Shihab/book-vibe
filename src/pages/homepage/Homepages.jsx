@@ -1,7 +1,9 @@
+import Banner from "../../components/homepage/banner";
+
 const Homepages = () => {
     return (
         <div>
-            <h1>this is homepage</h1>
+            <Banner></Banner>
         </div>
     );
 };
