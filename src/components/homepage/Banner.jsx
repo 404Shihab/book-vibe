@@ -2,7 +2,7 @@ import bookImg from '../../../assets/bookImg.png'
 const Banner = () => {
   return (
     <div>
-      <div className="hero bg-base-200 min-h-[70vh] rounded-2xl my-8 max-w-8xl mx-auto px-6">
+      <div className="hero bg-base-200 min-h-[70vh] rounded-2xl my-8 max-w-screen-2xl mx-auto px-6">
         
         <div className="hero-content flex-col lg:flex-row-reverse w-full justify-between">
           
